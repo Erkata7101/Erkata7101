@@ -14,13 +14,14 @@ and solve real-world problems through programming.
 - HTML
 - CSS
 - JavaScript
+- REACT
 - PHP
 - MySQL
 - Git and GitHub
   
 ## 📌 Current Projects
 - JavaScript Practice Projects
-  
+-React projects
 ## 🎯 My Goal
 To become a skilled software developer by building,
 testing, and improving real-world applications.
